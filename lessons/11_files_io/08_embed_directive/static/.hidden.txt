@@ -1,0 +1,1 @@
+file ẩn: chỉ được embed khi dùng tiền tố all:

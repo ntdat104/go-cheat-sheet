@@ -1,0 +1,5 @@
+output.txt
+*.prof
+*.out
+/bin/
+.DS_Store

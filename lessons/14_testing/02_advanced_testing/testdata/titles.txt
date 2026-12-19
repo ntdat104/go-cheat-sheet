@@ -1,0 +1,5 @@
+Hello, World!
+Go 1.24: b.Loop & testing
+   Xin chào   Việt Nam   
+---Dấu---gạch---
+C++ vs Go?

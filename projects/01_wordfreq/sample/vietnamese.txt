@@ -1,0 +1,3 @@
+Go là ngôn ngữ lập trình mã nguồn mở. Go đơn giản, Go nhanh, và Go
+rất phù hợp để viết dịch vụ mạng. Học Go không khó: hãy viết code mỗi ngày,
+đọc code của thư viện chuẩn, và viết test cho mọi thứ.

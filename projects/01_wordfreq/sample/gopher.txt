@@ -1,0 +1,7 @@
+Go is an open source programming language that makes it simple to build
+secure, scalable systems. Go was designed at Google in 2007 to improve
+programming productivity in an era of multicore, networked machines and
+large codebases. The designers wanted to address criticism of other
+languages in use at Google, but keep their useful characteristics.
+Go is syntactically similar to C, but also has memory safety, garbage
+collection, structural typing, and CSP-style concurrency.
